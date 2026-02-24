@@ -1,0 +1,34 @@
+# virtual env
+.venv
+venv
+env
+
+# secrets
+.env
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# logs
+*.log
+
+# qdrant data
+.qdrant
+qdrant_storage
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# docker
+*.pid

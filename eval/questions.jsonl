@@ -1,0 +1,2 @@
+{"question": "What is this document about?", "expects": ["purpose", "goal", "topic"]}
+{"question": "List key points mentioned.", "expects": ["-"]}
